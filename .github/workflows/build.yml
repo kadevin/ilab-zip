@@ -17,6 +17,9 @@ jobs:
     - name: Checkout
       uses: actions/checkout@v4
 
+    - name: Verify bundled 7-Zip (${{ matrix.arch }})
+      run: bash scripts/test-7zz.sh "iLab-zip/Resources/7zz-${{ matrix.arch }}"
+
     - name: Install XcodeGen
       run: brew install xcodegen
 
