@@ -55,6 +55,8 @@ struct GeneralSettingsView: View {
                         .foregroundStyle(.red)
                 }
             }
+
+            UpdateSettingsView()
         }
         .formStyle(.grouped)
         .padding()

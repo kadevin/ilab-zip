@@ -60,6 +60,23 @@
 "settings.finderDirectories" = "Finder 右键目录";
 "settings.finderDirectories.empty" = "未添加自定义目录";
 "settings.finderDirectories.add" = "添加目录";
+"settings.updates" = "检查更新";
+"settings.updates.currentVersion" = "当前版本：%@";
+"settings.updates.check" = "检查更新";
+"settings.updates.checking" = "正在检查更新...";
+"settings.updates.upToDate" = "已是最新版本";
+"settings.updates.available" = "发现新版本 %@";
+"settings.updates.download" = "下载最新版本";
+"settings.updates.downloading" = "正在下载...";
+"settings.updates.downloaded" = "已下载到“下载”文件夹，请打开 .dmg 并替换旧版应用";
+"settings.updates.reveal" = "在 Finder 中显示";
+"settings.updates.releasePage" = "前往 GitHub Release 页面";
+"settings.updates.error.rateLimited" = "GitHub API 请求过于频繁，请稍后再试或前往 Release 页面手动下载。";
+"settings.updates.error.httpStatus" = "GitHub 返回错误（HTTP %d）。";
+"settings.updates.error.invalidResponse" = "更新信息解析失败，请前往 Release 页面查看。";
+"settings.updates.error.noAsset" = "未找到适配当前芯片（%@）的安装包。";
+"settings.updates.error.network" = "无法连接 GitHub：%@";
+"settings.updates.error.download" = "下载失败：%@";
 
 // 密码库
 "vault.noLabel" = "无备注";

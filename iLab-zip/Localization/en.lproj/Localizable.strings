@@ -60,6 +60,23 @@
 "settings.finderDirectories" = "Finder Context Menu Folders";
 "settings.finderDirectories.empty" = "No custom folders added";
 "settings.finderDirectories.add" = "Add Folder";
+"settings.updates" = "Check for Updates";
+"settings.updates.currentVersion" = "Current version: %@";
+"settings.updates.check" = "Check for Updates";
+"settings.updates.checking" = "Checking for updates...";
+"settings.updates.upToDate" = "You're up to date";
+"settings.updates.available" = "New version %@ available";
+"settings.updates.download" = "Download Latest Version";
+"settings.updates.downloading" = "Downloading...";
+"settings.updates.downloaded" = "Downloaded to Downloads. Open the .dmg to replace the existing app.";
+"settings.updates.reveal" = "Show in Finder";
+"settings.updates.releasePage" = "Open GitHub Releases";
+"settings.updates.error.rateLimited" = "GitHub API rate limit reached. Try again later or download from the Releases page.";
+"settings.updates.error.httpStatus" = "GitHub returned an error (HTTP %d).";
+"settings.updates.error.invalidResponse" = "Could not parse update information. Please check the Releases page.";
+"settings.updates.error.noAsset" = "No installer found for your chip (%@).";
+"settings.updates.error.network" = "Could not connect to GitHub: %@";
+"settings.updates.error.download" = "Download failed: %@";
 
 // Vault
 "vault.noLabel" = "No label";
